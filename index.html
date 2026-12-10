@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#030303">
+<title>Music Labs</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><i data-i="play" data-s="16"></i>Music Labs</div>
+  <label class="add"><span data-i="plus"></span><input type="file" multiple accept="audio/*,.mp3,.m4a,.flac,.ogg,.opus,.wav,.aac" hidden></label>
+</header>
+<main>
+  <section id="home" class="on"></section>
+  <section id="search"><input id="q" type="search" placeholder="Buscar canciones o artistas"><div id="res"></div></section>
+  <section id="lib"></section>
+</main>
+<div id="mini">
+  <div class="pb"><div id="bar"></div></div>
+  <div class="mi" id="mopen"><div id="mcv" class="cv"></div><div class="t"><b id="mt"></b><small id="ma"></small></div></div>
+  <button id="mprev" data-i="prev"></button>
+  <button id="mplay"></button>
+  <button id="mnext" data-i="next"></button>
+</div>
+<nav>
+  <button data-t="home" class="on"><span data-i="home"></span>Inicio</button>
+  <button data-t="search"><span data-i="search"></span>Explorar</button>
+  <button data-t="lib"><span data-i="lib"></span>Biblioteca</button>
+</nav>
+<div id="full">
+  <button id="fclose" data-i="down" data-s="32"></button>
+  <div id="fcv" class="cv"></div>
+  <div class="ft"><div class="t"><h1 id="ft"></h1><p id="fa"></p></div><button id="ffav"></button></div>
+  <input id="seek" type="range" min="0" max="1000" value="0">
+  <div class="tm"><span id="tc">0:00</span><span id="td">0:00</span></div>
+  <div class="ctl">
+    <button id="fsh"></button><button id="fprev" data-i="prev" data-s="36"></button>
+    <button id="fplay" class="big"></button>
+    <button id="fnext" data-i="next" data-s="36"></button><button id="frep"></button>
+  </div>
+</div>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
